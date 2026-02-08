@@ -1,0 +1,296 @@
+Flipkart Clone - Online Shopping India
+
+================================================================================
+main-header = no content
+header-container = no content
+
+logo-section = no content
+logo = no content
+logo-text = Explore Plus
+explore = Explore Plus
+plus = Plus
+plus-icon = no content
+
+search-section = no content
+search-form = no content
+search-input = Search for products, brands and more
+search-button = no content
+fas fa-search = no content
+
+user-actions = no content
+action-item = no content
+action-link = no content
+action-text = Login / Become a Seller / More / Cart
+
+fas fa-user = no content
+dropdown = no content
+fas fa-chevron-down = no content
+
+cart = no content
+fas fa-shopping-cart = no content
+cart-count = 0
+
+================================================================================
+
+category-nav = no content
+category-container = no content
+
+category-item = no content
+
+fas fa-utensils = no content
+category-text = Grocery
+
+fas fa-mobile-alt = no content
+category-text = Mobiles
+
+fas fa-tshirt = no content
+category-text = Fashion
+fas fa-chevron-down = no content
+
+fas fa-desktop = no content
+category-text = Electronics
+fas fa-chevron-down = no content
+
+fas fa-home = no content
+category-text = Home
+fas fa-chevron-down = no content
+
+fas fa-tv = no content
+category-text = Appliances
+fas fa-chevron-down = no content
+
+fas fa-plane = no content
+category-text = Travel
+
+fas fa-tag = no content
+category-text = Top Offers
+
+fas fa-spa = no content
+category-text = Beauty, Toys & More
+fas fa-chevron-down = no content
+
+================================================================================
+
+main-content = no content
+
+hero-banner = no content
+hero-slider = no content
+
+slide = no content
+active = no content
+
+slide = no content
+slide = no content
+slide = no content
+
+slide-controls = no content
+
+slide-btn = no content
+prev = no content
+fas fa-chevron-left = no content
+
+slide-btn = no content
+next = no content
+fas fa-chevron-right = no content
+
+================================================================================
+product-section = no content
+
+section-header = no content
+section-title = Today's Top Offers
+view-all = View All
+
+product-scroll-container = no content
+
+-----------------------------------------------------------------------
+product-card = no content
+product-badge = 60% off / 50% off / 55% off / 45% off / 35% off
+product-image = no content
+product-title = product name
+product-rating = no content
+stars = ★★★★☆ / ★★★★★
+rating-count = 4.1 / 4.2 / 4.3 / 4.4 / 4.5
+product-price = no content
+current-price = ₹64,999 / ₹22,999 / ₹15,490 / ₹1,799 / ₹36,490 / ₹2,895
+original-price = ₹79,999 / ₹45,999 / ₹34,500 / ₹3,290 / ₹91,000 / ₹4,495
+discount = 18% off / 50% off / 55% off / 45% off / 60% off / 35% off
+product-description = product details
+
+---------------------------------------------------------------------------
+
+product-title = Samsung Galaxy S23 5G
+product-description = 256 GB, 8 GB RAM | Snapdragon 8 Gen 2
+
+product-title = Mi 5X 108 cm (43 inch)
+product-description = Full HD LED Smart Android TV
+
+product-title = Whirlpool 7.5 kg 5 Star
+product-description = Fully Automatic Top Load Washing Machine
+
+product-title = boAt Rockerz 550
+product-description = Over Ear Bluetooth Headphones
+
+product-title = LG 1.5 Ton 5 Star
+product-description = AI Dual Inverter Split AC
+
+product-title = Nike Revolution 6
+product-description = Running Shoes For Men
+
+
+================================================================================
+
+product-section = no content
+
+section-header = no content
+section-title = Best of Fashion
+view-all = View All
+
+product-scroll-container = no content
+
+product-card = no content
+product-badge = Min. 60% off / Min. 50% off / Min. 40% off / Min. 70% off / Min. 50% off / Min. 60% off
+product-image = no content
+product-title = product name
+product-rating = no content
+stars = ★★★★☆
+rating-count = 4.0 / 4.1 / 4.2 / 4.3
+product-price = no content
+current-price = ₹499 / ₹399 / ₹699 / ₹499 / ₹499 / ₹1,099
+original-price = ₹1,299 / ₹999 / ₹1,999 / ₹1,999 / ₹999 / ₹2,495
+discount = 61% off / 60% off / 65% off / 75% off / 50% off / 55% off
+product-description = product details
+
+-----------------------------------------------------------------------
+
+product-title = Men's Regular Fit Shirt
+product-description = Duke Blue | Cotton Blend
+
+product-title = Women's Printed Kurti
+product-description = Rayon | Regular Fit
+
+product-title = Men's Slim Fit Jeans
+product-description = Blue Denim | Stretchable
+
+product-title = Women's Embroidered Saree
+product-description = Georgette | Blouse Piece Included
+
+product-title = Women's Casual Shoes
+product-description = White | Sneakers For Women
+
+product-title = Men's Analog Watch
+product-description = Fastrack | Stainless Steel Strap
+
+
+----------------------------------------------------------------------------
+
+
+product-section = no content
+section-title = Best of Fashion
+view-all = View All
+product-card = no content
+product-badge = discount
+product-title = product name
+stars = rating stars
+rating-count = rating
+current-price = price
+original-price = price
+discount = offer
+product-description = details
+
+
+================================================================================
+
+product-section = no content
+
+section-header = no content
+section-title = Best of Electronics
+view-all = View All
+
+product-scroll-container = no content
+
+product-card = no content
+product-badge = 45% off / 50% off / 40% off / 35% off / 30% off / 25% off
+product-image = no content
+product-title = product name
+product-rating = no content
+stars = ★★★★☆
+rating-count = 4.1 / 4.2 / 4.3 / 4.4
+product-price = no content
+current-price = ₹58,990 / ₹4,990 / ₹3,999 / ₹12,999 / ₹64,990 / ₹1,499
+original-price = ₹1,07,000 / ₹9,990 / ₹6,999 / ₹19,999 / ₹92,999 / ₹1,999
+discount = 45% off / 50% off / 42% off / 35% off / 30% off / 25% off
+product-description = product details
+
+
+--------------------------------------------------------------------------------
+
+product-title = HP Pavilion 15.6 inch
+product-description = Intel Core i5 | 16GB RAM | 512GB SSD
+
+product-title = Sony WH-CH520
+product-description = Wireless Bluetooth Headset
+
+product-title = Anker Soundcore Select 2
+product-description = Bluetooth Speaker | 16H Playtime
+
+product-title = Gigabyte 24 inch Gaming Monitor
+product-description = 144Hz Refresh Rate | 1ms Response
+
+product-title = HP Victus Gaming Desktop
+product-description = Ryzen 5 | 8GB RAM | 512GB SSD | GTX 1650
+
+product-title = Razer DeathAdder Essential
+product-description = Gaming Mouse | 6400 DPI
+
+
+--------------------------------------------------------------------------------
+
+product-section = no content
+section-title = Best of Electronics
+view-all = View All
+product-card = no content
+product-badge = discount
+product-title = product name
+stars = rating stars
+rating-count = rating
+current-price = price
+original-price = price
+discount = offer
+product-description = details
+
+
+================================================================================
+
+main-footer = no content
+footer-container = no content
+
+footer-section = no content
+footer-title = ABOUT / GROUP COMPANIES / HELP / CONSUMER POLICY / Mail Us
+footer-links = no content
+footer-text = Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru, 560103, Karnataka, India
+
+footer-bottom = no content
+footer-bottom-content = no content
+copyright = no content
+fas fa-briefcase = no content
+span = Become a Seller
+fas fa-star = no content
+span = Advertise
+fas fa-gift = no content
+span = Gift Cards
+fas fa-question-circle = no content
+span = Help Center
+span = © 2023 Flipkart Clone
+
+payment-methods = no content
+fab fa-cc-visa = no content
+fab fa-cc-mastercard = no content
+fab fa-cc-paypal = no content
+fab fa-cc-apple-pay = no content
+
+
+--------------------------------------------------------------------------------
+
+footer-title = ABOUT / GROUP COMPANIES / HELP / CONSUMER POLICY / Mail Us
+footer-text = Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru, 560103, Karnataka, India
+span = Become a Seller / Advertise / Gift Cards / Help Center / © 2023 Flipkart Clone
